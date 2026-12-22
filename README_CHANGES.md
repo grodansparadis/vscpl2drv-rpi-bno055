@@ -1,10 +1,15 @@
 # Changes in vscpl2drv-rpi-bno055
 
-All notable changes to this driver are listed here.
+Every change that goes into a release is listed here, newest release first.
+Add each change under **Unreleased** when it is made. When a release is
+tagged, rename **Unreleased** to the version and date, and start a new
+**Unreleased** section above it.
 
-## 2026.12.1 - 2026-12-22
+## Unreleased
 
-### Added
+## v2026.12.2-alpha - 2026-12-22
+
+First alpha: tested with simulated sensors only, not yet on a Raspberry Pi with a real sensor.
 
 - First version of the driver: reads Bosch BNO055 absolute orientation sensors on Linux I²C buses (Raspberry Pi 32-bit and 64-bit and other Linux computers) and sends the acceleration, angular rate, magnetic flux density, orientation (pitch, roll and heading from the chip's fusion) and chip temperature as VSCP measurement events.
 - The chip is read with Bosch Sensortec's BNO055 Sensor API (commit 6c5d87b), fetched by CMake (BSD-3-Clause, its license installed with the driver).
